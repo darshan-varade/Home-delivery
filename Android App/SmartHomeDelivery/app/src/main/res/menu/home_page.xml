@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_action_my_profile"
+        android:icon="@drawable/profileimage"
+        android:orderInCategory="100"
+        android:title="My Profile"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/menu_action_my_order"
+        android:orderInCategory="101"
+        android:title="My Order"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_action_my_address"
+        android:orderInCategory="102"
+        android:title="My Address"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_action_logout"
+        android:icon="@drawable/profileimage"
+        android:orderInCategory="103"
+        android:title="Logout"
+        app:showAsAction="never" />
+</menu>

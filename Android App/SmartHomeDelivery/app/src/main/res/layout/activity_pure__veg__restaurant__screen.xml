@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.Pure_Veg_Restaurant_Screen"
+    >
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="135dp"
+            android:id="@+id/img_pure_veg_head_image"
+            android:src="@drawable/pure_veg_place1"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/txt_Pure_Veg_action_bar"
+            android:drawableLeft="@drawable/arrow_back"
+            android:text="Pure Veg Places"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="24dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginLeft="16dp"
+            android:fontFamily="serif"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/txt_pure_veg_heading_title"
+            android:layout_below="@+id/img_pure_veg_head_image"
+            android:text="Pure Veg Places"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="24dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginLeft="16dp"
+            android:fontFamily="serif"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/txt_pure_veg_heading_desc"
+            android:layout_below="@+id/txt_pure_veg_heading_title"
+            android:text="Restaurant delivering the best vegetarian fare"
+            android:textColor="@color/extreame_dark_grey"
+            android:layout_marginLeft="16dp"
+            android:layout_marginBottom="16dp"
+            android:textSize="14dp"
+            android:fontFamily="serif"
+            />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:id="@+id/view"
+            android:layout_marginTop="10dp"
+            android:layout_below="@+id/txt_pure_veg_heading_desc"
+            android:background="@color/extreame_dark_grey"/>
+
+        <ListView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/lv_pure_veg"
+            android:layout_below="@+id/view"/>
+
+
+        <ProgressBar
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/progress"
+            android:layout_centerInParent="true"
+            android:visibility="gone"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/tv_no_record"
+            android:text="No Record"
+            android:visibility="gone"/>
+
+    </RelativeLayout>
+
+
+
+
+
+<!--        <androidx.cardview.widget.CardView-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:id="@+id/pure_veg_cardview3"-->
+<!--            app:cardBackgroundColor="@color/white"-->
+<!--            app:cardElevation="10dp"-->
+<!--            app:cardCornerRadius="4dp"-->
+<!--            android:layout_marginTop="2dp"-->
+<!--            android:layout_marginLeft="2dp"-->
+<!--            android:layout_marginRight="2dp"-->
+<!--            >-->
+
+<!--            <LinearLayout-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:orientation="horizontal"-->
+<!--                >-->
+
+<!--                <ImageView-->
+<!--                    android:layout_width="100dp"-->
+<!--                    android:layout_height="100dp"-->
+<!--                    android:id="@+id/img_pure_veg_restaurant3"-->
+<!--                    android:src="@drawable/veg_thali_round"-->
+<!--                    />-->
+<!--                <LinearLayout-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:orientation="vertical">-->
+
+<!--                    <TextView-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:id="@+id/txt_pure_veg_restaurant3_name"-->
+<!--                        android:text="Food On Call"-->
+<!--                        android:textSize="22dp"-->
+<!--                        android:textStyle="bold"-->
+<!--                        android:textColor="@color/black"-->
+<!--                        android:layout_marginTop="5dp"-->
+<!--                        android:layout_marginLeft="5dp"-->
+<!--                        android:layout_marginRight="5dp"/>-->
+
+<!--                    <TextView-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:id="@+id/txt_pure_veg_restaurant3_desc"-->
+<!--                        android:text="North Indian, Chinese,South Indian"-->
+<!--                        android:textSize="14dp"-->
+<!--                        android:textColor="@color/extreame_dark_grey"-->
+<!--                        android:layout_marginLeft="5dp"-->
+<!--                        />-->
+
+<!--                    <LinearLayout-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:orientation="horizontal">-->
+
+<!--                        <TextView-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:id="@+id/txt_pure_veg_restaurant3_rate_per_person"-->
+<!--                            android:text="150 Rs per person"-->
+<!--                            android:textSize="14dp"-->
+<!--                            android:textColor="@color/dark_grey1"-->
+<!--                            android:layout_marginLeft="5dp"-->
+<!--                            android:layout_marginRight="10dp"-->
+<!--                            />-->
+
+<!--                        <TextView-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:id="@+id/txt_pure_veg_restaurant3_ablic"-->
+<!--                            android:text="|"-->
+<!--                            android:textSize="14dp"-->
+<!--                            android:textColor="@color/dark_grey1"-->
+<!--                            android:layout_marginLeft="5dp"-->
+<!--                            android:layout_marginRight="10dp"-->
+<!--                            />-->
+
+<!--                        <TextView-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:id="@+id/txt_pure_veg_restaurant3_time"-->
+<!--                            android:text="45 min"-->
+<!--                            android:textSize="14dp"-->
+<!--                            android:textColor="@color/dark_grey1"-->
+<!--                            android:layout_marginLeft="10dp"-->
+
+<!--                            />-->
+
+<!--                    </LinearLayout>-->
+
+<!--                    <RatingBar-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:id="@+id/rating_pure_veg_restaurant3"-->
+<!--                        android:numStars="5"-->
+<!--                        android:rating="4"-->
+<!--                        android:scaleY="0.5"-->
+<!--                        android:scaleX="0.5"/>-->
+
+<!--                </LinearLayout>-->
+
+<!--            </LinearLayout>-->
+
+<!--        </androidx.cardview.widget.CardView>-->
+
+<!--        <androidx.cardview.widget.CardView-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:id="@+id/pure_veg_cardview4"-->
+<!--            app:cardBackgroundColor="@color/white"-->
+<!--            app:cardElevation="10dp"-->
+<!--            app:cardCornerRadius="4dp"-->
+<!--            android:layout_marginTop="2dp"-->
+<!--            android:layout_marginLeft="2dp"-->
+<!--            android:layout_marginRight="2dp"-->
+<!--            >-->
+
+<!--            <LinearLayout-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:orientation="horizontal"-->
+<!--                >-->
+
+<!--                <ImageView-->
+<!--                    android:layout_width="100dp"-->
+<!--                    android:layout_height="100dp"-->
+<!--                    android:id="@+id/img_pure_veg_restaurant4"-->
+<!--                    android:src="@drawable/paneer_thali_round"-->
+<!--                    />-->
+<!--                <LinearLayout-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:orientation="vertical">-->
+
+<!--                    <TextView-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:id="@+id/txt_pure_veg_restaurant4_name"-->
+<!--                        android:text="Panino Restaurant"-->
+<!--                        android:textSize="22dp"-->
+<!--                        android:textStyle="bold"-->
+<!--                        android:textColor="@color/black"-->
+<!--                        android:layout_marginTop="5dp"-->
+<!--                        android:layout_marginLeft="5dp"-->
+<!--                        android:layout_marginRight="5dp"/>-->
+
+<!--                    <TextView-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:id="@+id/txt_pure_veg_restaurant4_desc"-->
+<!--                        android:text="Fast Food,North Indian,Chinese"-->
+<!--                        android:textSize="14dp"-->
+<!--                        android:textColor="@color/extreame_dark_grey"-->
+<!--                        android:layout_marginLeft="5dp"-->
+<!--                        />-->
+
+<!--                    <LinearLayout-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:orientation="horizontal">-->
+
+<!--                        <TextView-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:id="@+id/txt_pure_veg_restaurant4_rate_per_person"-->
+<!--                            android:text="100 Rs per person"-->
+<!--                            android:textSize="14dp"-->
+<!--                            android:textColor="@color/dark_grey1"-->
+<!--                            android:layout_marginLeft="5dp"-->
+<!--                            android:layout_marginRight="10dp"-->
+<!--                            />-->
+
+<!--                        <TextView-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:id="@+id/txt_pure_veg_restaurant4_ablic"-->
+<!--                            android:text="|"-->
+<!--                            android:textSize="14dp"-->
+<!--                            android:textColor="@color/dark_grey1"-->
+<!--                            android:layout_marginLeft="5dp"-->
+<!--                            android:layout_marginRight="10dp"-->
+<!--                            />-->
+
+<!--                        <TextView-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:id="@+id/txt_pure_veg_restaurant4_time"-->
+<!--                            android:text="30 min"-->
+<!--                            android:textSize="14dp"-->
+<!--                            android:textColor="@color/dark_grey1"-->
+<!--                            android:layout_marginLeft="10dp"-->
+
+<!--                            />-->
+
+<!--                    </LinearLayout>-->
+
+<!--                    <RatingBar-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:id="@+id/rating_pure_veg_restaurant4"-->
+<!--                        android:numStars="5"-->
+<!--                        android:rating="4"-->
+<!--                        android:scaleY="0.5"-->
+<!--                        android:scaleX="0.5"/>-->
+
+<!--                </LinearLayout>-->
+
+<!--            </LinearLayout>-->
+
+<!--        </androidx.cardview.widget.CardView>-->
+

@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.SingleItem"
+    >
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    <ProgressBar
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/progress"
+        android:layout_centerInParent="true"
+        android:visibility="gone"
+        />
+
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:id="@+id/img_single_dish"
+        android:src="@drawable/item_loading"
+        />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/l1"
+                android:orientation="horizontal"
+                android:layout_below="@+id/img_single_dish">
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/txt_restaurant_name"
+                android:textSize="18dp"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/txt_category_type_single_item"
+                    android:textSize="12dp"
+                    android:textColor="@color/colorPurpleT"
+                    android:textStyle="bold"
+                    android:textAlignment="textEnd"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"/>
+
+            </LinearLayout>
+
+            <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/txt_item_name"
+                android:layout_below="@+id/l1"
+            android:textSize="18dp"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/txt_item_category"
+            android:layout_below="@+id/txt_item_name"
+            android:textSize="14dp"
+            android:textColor="@color/black"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/txt_item_desc"
+            android:layout_below="@+id/txt_item_category"
+            android:textSize="14dp"
+            android:textColor="@color/black"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/l2"
+                android:layout_below="@+id/txt_item_desc"
+                android:orientation="horizontal"
+                android:layout_marginTop="5dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                >
+
+                <TextView
+                    android:layout_width="150dp"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/txt_item_rate_per_person"
+                    android:textSize="14dp"
+                    android:textColor="@color/dark_grey1"
+                    android:layout_marginLeft="5dp"
+                    />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/txt_single_item_suggextion_restaurant_ablic"
+                    android:text="|"
+                    android:textSize="14dp"
+                    android:textColor="@color/dark_grey1"
+                    />
+
+                <TextView
+                    android:layout_width="150dp"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/txt_item_time"
+                    android:textSize="14dp"
+                    android:textAlignment="center"
+                    android:textColor="@color/dark_grey1"
+                    android:layout_marginLeft="10dp"
+
+                    />
+
+            </LinearLayout>
+
+
+            <RatingBar
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/rating_single_order"
+                android:layout_below="@+id/l2"
+            android:numStars="5"
+            android:scaleY="0.5"
+            android:scaleX="0.5"
+                android:isIndicator="true"/>
+
+        <CheckBox
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/chk_drone_delivery_availiable"
+            android:text="Drone Delivery Is Available"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:textSize="14dp"
+            android:buttonTint="@color/colorBlue"
+            android:layout_below="@+id/rating_single_order"
+            android:visibility="gone"/>
+
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/btn_add_address"
+                android:layout_below="@+id/chk_drone_delivery_availiable"
+                android:text="Add Address"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:background="@drawable/bg_ui"
+                android:layout_marginBottom="2dp"/>
+
+            <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/btn_place_order"
+                android:layout_below="@id/btn_add_address"
+            android:text="Place Order"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:background="@drawable/bg_ui"
+            android:layout_marginBottom="2dp"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/cv_customer_review"
+            android:layout_below="@+id/btn_place_order"
+            android:layout_marginTop="4dp"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="10dp"
+            app:cardBackgroundColor="@color/white"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+            android:layout_marginBottom="5dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/txt_customer_review"
+            android:layout_below="@+id/btn_place_order"
+            android:text="Customer Reviews"
+            android:textSize="16dp"
+            android:textStyle="bold"
+            android:textColor="@color/colorPurple"
+            android:layout_marginLeft="10dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/l3"
+                android:orientation="horizontal"
+                android:layout_marginTop="25dp"
+                >
+        <RatingBar
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/rating_single_order_review"
+            android:rating="4"
+            android:numStars="5"
+            android:isIndicator="true"
+            android:scaleY="0.5"
+            android:scaleX="0.5"
+            android:layout_gravity="left"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/txt_single_order_review"
+            android:text="4 out of 5"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="12dp"
+            android:layout_gravity="center"
+            />
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/img_right_side_arrow"
+            android:src="@drawable/right_side_arrow"
+            android:layout_gravity="center|right"
+            android:layout_marginLeft="40dp"
+            />
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/cv_customer_review"
+            android:id="@+id/txt_recommended"
+            android:text="Recommended"
+            android:textStyle="bold"
+            android:textColor="@color/colorPurple"
+            android:textSize="16dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"/>
+
+        <ListView
+            android:layout_width="match_parent"
+            android:layout_height="500dp"
+            android:id="@+id/lv_single_item_suggestion_item"
+            android:layout_below="@+id/txt_recommended"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/tv_no_record"
+            android:text="No Record"
+            android:visibility="gone"/>
+
+    </RelativeLayout>
+
+</ScrollView>
